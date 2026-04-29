@@ -7,7 +7,7 @@ Bem-vindo ao meu repositório de Cyber Security! Aqui você encontrará um acerv
 **Vamos ficar conectados! Siga-me nas redes sociais:**
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/diegocharliston)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diegocharliston)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/diego-charliston-108096a7)
 
 ---
 
@@ -673,7 +673,7 @@ Os profissionais de segurança da informação geralmente atuam em atividades co
 **⭐ Se este repositório foi útil para você, deixe uma estrela!**
 
 [![GitHub](https://img.shields.io/badge/GitHub-diegocharliston-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/diegocharliston)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-diegocharliston-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diegocharliston)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-diegocharliston-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/diego-charliston-108096a7)
 
 *Feito com ❤️ por Diego Charliston*
 
